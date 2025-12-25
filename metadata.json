@@ -1,0 +1,8 @@
+{
+  "name": "SchoolMate",
+  "description": "A futuristic 3D school management application with glassmorphism and advanced UI elements for students.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
